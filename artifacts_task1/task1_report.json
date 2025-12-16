@@ -1,0 +1,71 @@
+{
+  "task": "task1",
+  "dataset": {
+    "drebin_csv": "data\\drebin-215-dataset-5555malware-9476-benign.CLEAN.csv",
+    "features_categories_csv": "data\\dataset-features-categories.csv",
+    "n_rows": 15031,
+    "n_features_total": 215,
+    "label_col": "class"
+  },
+  "feature_sets": {
+    "perm_count": 113,
+    "perm_api_count": 185
+  },
+  "results": [
+    {
+      "algo": "svm",
+      "feature_set": "perm",
+      "model_path": "artifacts_task1\\models\\svm__perm.joblib",
+      "metrics": {
+        "accuracy": 0.9371466577984703,
+        "precision": 0.9475728155339805,
+        "recall": 0.8784878487848785,
+        "f1": 0.9117234936945353
+      }
+    },
+    {
+      "algo": "svm",
+      "feature_set": "perm_api",
+      "model_path": "artifacts_task1\\models\\svm__perm_api.joblib",
+      "metrics": {
+        "accuracy": 0.9750581975390755,
+        "precision": 0.9692028985507246,
+        "recall": 0.963096309630963,
+        "f1": 0.9661399548532731
+      }
+    },
+    {
+      "algo": "logreg",
+      "feature_set": "perm",
+      "model_path": "artifacts_task1\\models\\logreg__perm.joblib",
+      "metrics": {
+        "accuracy": 0.9361489857000332,
+        "precision": 0.9380362249761678,
+        "recall": 0.8856885688568857,
+        "f1": 0.9111111111111111
+      }
+    },
+    {
+      "algo": "logreg",
+      "feature_set": "perm_api",
+      "model_path": "artifacts_task1\\models\\logreg__perm_api.joblib",
+      "metrics": {
+        "accuracy": 0.9750581975390755,
+        "precision": 0.9692028985507246,
+        "recall": 0.963096309630963,
+        "f1": 0.9661399548532731
+      }
+    }
+  ],
+  "best_model": {
+    "algo": "svm",
+    "feature_set": "perm_api",
+    "model_path": "artifacts_task1\\models\\svm__perm_api.joblib",
+    "metrics": {
+      "accuracy": 0.9750581975390755,
+      "precision": 0.9692028985507246,
+      "recall": 0.963096309630963,
+      "f1": 0.9661399548532731
+    }
+  }
+}
